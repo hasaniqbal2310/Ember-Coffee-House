@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://ember-coffee-house.netlify.app/sitemap.xml
